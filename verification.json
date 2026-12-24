@@ -1,0 +1,509 @@
+{
+  "pin": {
+    "sha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+    "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83"
+  },
+  "mountedCopiedExport": true,
+  "verifiedRuleReceipts": 6,
+  "rules": {
+    "scope": {
+      "token": "SLscope",
+      "objectId": "sha256-7ddd828d482da21e31ddb94ae5116813f5bb6f2ac4ee9e28439c7645c20f0b5b",
+      "receipt": "receipts/scope.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_4844bc81b67245e6ae73cfea",
+        "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+        "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-58fa25031c8297f2b877cf04885a6b47f5945b930e0e181e4d581bf36f074658",
+        "pack": {
+          "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+          "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83"
+        }
+      }
+    },
+    "currency": {
+      "token": "SLcurrency",
+      "objectId": "sha256-e3f57cb0037faf9c30c55889d553740a946c544c1aa3b554a27063299eed5347",
+      "receipt": "receipts/currency.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_b8db215c16be4970b73b4683",
+        "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+        "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-0df5577b2847e34ad02d7fc945ca40fcf385d63dbffc46377904fc732136de0f",
+        "pack": {
+          "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+          "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83"
+        }
+      }
+    },
+    "available": {
+      "token": "SLavailable",
+      "objectId": "sha256-8de8b94b679e3285fb8e74e07e4abc58f0a4068a5aeee02b3227ad1d6b1364c4",
+      "receipt": "receipts/available.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_5fe95aa056be4d118c0ec3f1",
+        "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+        "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-a584c78629e1385d6136e240b2059964938cf4a257ae1ed939e703408d3f122b",
+        "pack": {
+          "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+          "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83"
+        }
+      }
+    },
+    "allin": {
+      "token": "SLallin",
+      "objectId": "sha256-3f6c9ad65290ddb4ba70d512ddbce618aa1013c0621229e8e04cfdd9589387b7",
+      "receipt": "receipts/allin.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_97c06cfc6a4f4bf38ed98017",
+        "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+        "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-e1b04bd9d1733c016d5078f47a8ad25bd54e848789c0560469c660177593d08b",
+        "pack": {
+          "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+          "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83"
+        }
+      }
+    },
+    "refund": {
+      "token": "SLrefund",
+      "objectId": "sha256-fb35a963cd3448dd05e2c07b266f85e9b996bdf136eeaa812beafca50a9a58dc",
+      "receipt": "receipts/refund.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_64a61647d3e54117a25cdf94",
+        "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+        "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-bc41e5b42fb93982f3e959143290ef841cb3ba98d0d32b6da05f6c72db2d9803",
+        "pack": {
+          "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+          "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83"
+        }
+      }
+    },
+    "decision": {
+      "token": "SLdecision",
+      "objectId": "sha256-9ad1c3f19076826aa6ce097a31cf5928bc52306585f250e29e17892a86f2cf68",
+      "receipt": "receipts/decision.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_e9104e2f736c40c3bdc0f897",
+        "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+        "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc",
+        "pack": {
+          "byteSha256": "3d1b95ec1ce63ecec0d64ab5febee22adc3430f58a42b13aa85742c2b64fe489",
+          "stateRoot": "sha256-493b4479488dd24cdf644d585c378573869f426c8b36c0c22bc62c9c29177b83"
+        }
+      }
+    }
+  },
+  "negativeChecks": {
+    "wrongRuleReceiptRejected": true,
+    "alteredImageVerifyRejected": true,
+    "alteredImageCiteRejected": true
+  },
+  "results": [
+    {
+      "case": "clear-saving",
+      "status": "REVIEW_SWITCH",
+      "ruleId": "SLdecision",
+      "reason": "Positive net savings meet threshold; verify terms and request approval.",
+      "currency": "USD",
+      "minorDigits": 2,
+      "alternativeAllIn": "90000",
+      "keepFutureCash": "0",
+      "switchFutureCash": "-5000",
+      "netSaving": "5000",
+      "supportingRuleIds": [
+        "SLscope",
+        "SLcurrency",
+        "SLavailable",
+        "SLallin",
+        "SLrefund",
+        "SLdecision"
+      ],
+      "receipt": "receipts/decision.json",
+      "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc"
+    },
+    {
+      "case": "nonrefundable",
+      "status": "KEEP",
+      "ruleId": "SLdecision",
+      "reason": "Switching does not meet the explicit positive savings threshold.",
+      "currency": "USD",
+      "minorDigits": 2,
+      "alternativeAllIn": "90000",
+      "keepFutureCash": "0",
+      "switchFutureCash": "90000",
+      "netSaving": "-90000",
+      "supportingRuleIds": [
+        "SLscope",
+        "SLcurrency",
+        "SLavailable",
+        "SLallin",
+        "SLrefund",
+        "SLdecision"
+      ],
+      "receipt": "receipts/decision.json",
+      "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc"
+    },
+    {
+      "case": "unpaid-original",
+      "status": "REVIEW_SWITCH",
+      "ruleId": "SLdecision",
+      "reason": "Positive net savings meet threshold; verify terms and request approval.",
+      "currency": "USD",
+      "minorDigits": 2,
+      "alternativeAllIn": "90000",
+      "keepFutureCash": "100000",
+      "switchFutureCash": "90000",
+      "netSaving": "10000",
+      "supportingRuleIds": [
+        "SLscope",
+        "SLcurrency",
+        "SLavailable",
+        "SLallin",
+        "SLrefund",
+        "SLdecision"
+      ],
+      "receipt": "receipts/decision.json",
+      "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc"
+    },
+    {
+      "case": "separate-cancel-fee",
+      "status": "KEEP",
+      "ruleId": "SLdecision",
+      "reason": "Switching does not meet the explicit positive savings threshold.",
+      "currency": "USD",
+      "minorDigits": 2,
+      "alternativeAllIn": "90000",
+      "keepFutureCash": "0",
+      "switchFutureCash": "-1500",
+      "netSaving": "1500",
+      "supportingRuleIds": [
+        "SLscope",
+        "SLcurrency",
+        "SLavailable",
+        "SLallin",
+        "SLrefund",
+        "SLdecision"
+      ],
+      "receipt": "receipts/decision.json",
+      "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc"
+    },
+    {
+      "case": "exact-threshold",
+      "status": "REVIEW_SWITCH",
+      "ruleId": "SLdecision",
+      "reason": "Positive net savings meet threshold; verify terms and request approval.",
+      "currency": "USD",
+      "minorDigits": 2,
+      "alternativeAllIn": "91000",
+      "keepFutureCash": "0",
+      "switchFutureCash": "-4000",
+      "netSaving": "4000",
+      "supportingRuleIds": [
+        "SLscope",
+        "SLcurrency",
+        "SLavailable",
+        "SLallin",
+        "SLrefund",
+        "SLdecision"
+      ],
+      "receipt": "receipts/decision.json",
+      "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc"
+    },
+    {
+      "case": "one-cent-under",
+      "status": "KEEP",
+      "ruleId": "SLdecision",
+      "reason": "Switching does not meet the explicit positive savings threshold.",
+      "currency": "USD",
+      "minorDigits": 2,
+      "alternativeAllIn": "91001",
+      "keepFutureCash": "0",
+      "switchFutureCash": "-3999",
+      "netSaving": "3999",
+      "supportingRuleIds": [
+        "SLscope",
+        "SLcurrency",
+        "SLavailable",
+        "SLallin",
+        "SLrefund",
+        "SLdecision"
+      ],
+      "receipt": "receipts/decision.json",
+      "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc"
+    },
+    {
+      "case": "zero-saving-zero-threshold",
+      "status": "KEEP",
+      "ruleId": "SLdecision",
+      "reason": "Switching does not meet the explicit positive savings threshold.",
+      "currency": "USD",
+      "minorDigits": 2,
+      "alternativeAllIn": "95000",
+      "keepFutureCash": "0",
+      "switchFutureCash": "0",
+      "netSaving": "0",
+      "supportingRuleIds": [
+        "SLscope",
+        "SLcurrency",
+        "SLavailable",
+        "SLallin",
+        "SLrefund",
+        "SLdecision"
+      ],
+      "receipt": "receipts/decision.json",
+      "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc"
+    },
+    {
+      "case": "quantity-mismatch",
+      "status": "NOT_COMPARABLE",
+      "ruleId": "SLscope",
+      "reason": "Scope, service or delivery mismatch.",
+      "receipt": "receipts/scope.json",
+      "bundleSha256": "sha256-58fa25031c8297f2b877cf04885a6b47f5945b930e0e181e4d581bf36f074658"
+    },
+    {
+      "case": "service-mismatch",
+      "status": "NOT_COMPARABLE",
+      "ruleId": "SLscope",
+      "reason": "Scope, service or delivery mismatch.",
+      "receipt": "receipts/scope.json",
+      "bundleSha256": "sha256-58fa25031c8297f2b877cf04885a6b47f5945b930e0e181e4d581bf36f074658"
+    },
+    {
+      "case": "scope-unknown",
+      "status": "HOLD",
+      "ruleId": "SLscope",
+      "reason": "Missing or invalid scope field.",
+      "receipt": "receipts/scope.json",
+      "bundleSha256": "sha256-58fa25031c8297f2b877cf04885a6b47f5945b930e0e181e4d581bf36f074658"
+    },
+    {
+      "case": "currency-mismatch",
+      "status": "HOLD",
+      "ruleId": "SLcurrency",
+      "reason": "Different or unverified monetary basis.",
+      "receipt": "receipts/currency.json",
+      "bundleSha256": "sha256-0df5577b2847e34ad02d7fc945ca40fcf385d63dbffc46377904fc732136de0f"
+    },
+    {
+      "case": "minor-unit-mismatch",
+      "status": "HOLD",
+      "ruleId": "SLcurrency",
+      "reason": "Different or unverified monetary basis.",
+      "receipt": "receipts/currency.json",
+      "bundleSha256": "sha256-0df5577b2847e34ad02d7fc945ca40fcf385d63dbffc46377904fc732136de0f"
+    },
+    {
+      "case": "availability-unknown",
+      "status": "HOLD",
+      "ruleId": "SLavailable",
+      "reason": "Availability, expiry or cancellation terms are not confirmed current.",
+      "receipt": "receipts/available.json",
+      "bundleSha256": "sha256-a584c78629e1385d6136e240b2059964938cf4a257ae1ed939e703408d3f122b"
+    },
+    {
+      "case": "quote-expires-now",
+      "status": "HOLD",
+      "ruleId": "SLavailable",
+      "reason": "Availability, expiry or cancellation terms are not confirmed current.",
+      "receipt": "receipts/available.json",
+      "bundleSha256": "sha256-a584c78629e1385d6136e240b2059964938cf4a257ae1ed939e703408d3f122b"
+    },
+    {
+      "case": "cancel-quote-expired",
+      "status": "HOLD",
+      "ruleId": "SLavailable",
+      "reason": "Availability, expiry or cancellation terms are not confirmed current.",
+      "receipt": "receipts/available.json",
+      "bundleSha256": "sha256-a584c78629e1385d6136e240b2059964938cf4a257ae1ed939e703408d3f122b"
+    },
+    {
+      "case": "ambiguous-time",
+      "status": "HOLD",
+      "ruleId": "SLavailable",
+      "reason": "Availability, expiry or cancellation terms are not confirmed current.",
+      "receipt": "receipts/available.json",
+      "bundleSha256": "sha256-a584c78629e1385d6136e240b2059964938cf4a257ae1ed939e703408d3f122b"
+    },
+    {
+      "case": "invalid-calendar-date",
+      "status": "HOLD",
+      "ruleId": "SLavailable",
+      "reason": "Availability, expiry or cancellation terms are not confirmed current.",
+      "receipt": "receipts/available.json",
+      "bundleSha256": "sha256-a584c78629e1385d6136e240b2059964938cf4a257ae1ed939e703408d3f122b"
+    },
+    {
+      "case": "unknown-tax",
+      "status": "HOLD",
+      "ruleId": "SLallin",
+      "reason": "Missing, invalid or unconfirmed required price component.",
+      "receipt": "receipts/allin.json",
+      "bundleSha256": "sha256-e1b04bd9d1733c016d5078f47a8ad25bd54e848789c0560469c660177593d08b"
+    },
+    {
+      "case": "uncertain-discount",
+      "status": "HOLD",
+      "ruleId": "SLallin",
+      "reason": "Missing, invalid or unconfirmed required price component.",
+      "receipt": "receipts/allin.json",
+      "bundleSha256": "sha256-e1b04bd9d1733c016d5078f47a8ad25bd54e848789c0560469c660177593d08b"
+    },
+    {
+      "case": "confirmed-discount",
+      "status": "REVIEW_SWITCH",
+      "ruleId": "SLdecision",
+      "reason": "Positive net savings meet threshold; verify terms and request approval.",
+      "currency": "USD",
+      "minorDigits": 2,
+      "alternativeAllIn": "80000",
+      "keepFutureCash": "0",
+      "switchFutureCash": "-15000",
+      "netSaving": "15000",
+      "supportingRuleIds": [
+        "SLscope",
+        "SLcurrency",
+        "SLavailable",
+        "SLallin",
+        "SLrefund",
+        "SLdecision"
+      ],
+      "receipt": "receipts/decision.json",
+      "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc"
+    },
+    {
+      "case": "negative-cost",
+      "status": "HOLD",
+      "ruleId": "SLallin",
+      "reason": "Missing, invalid or unconfirmed required price component.",
+      "receipt": "receipts/allin.json",
+      "bundleSha256": "sha256-e1b04bd9d1733c016d5078f47a8ad25bd54e848789c0560469c660177593d08b"
+    },
+    {
+      "case": "discount-exceeds-total",
+      "status": "HOLD",
+      "ruleId": "SLallin",
+      "reason": "Discount exceeds all-in gross amount.",
+      "receipt": "receipts/allin.json",
+      "bundleSha256": "sha256-e1b04bd9d1733c016d5078f47a8ad25bd54e848789c0560469c660177593d08b"
+    },
+    {
+      "case": "unknown-refund",
+      "status": "HOLD",
+      "ruleId": "SLrefund",
+      "reason": "Missing, invalid or potentially double-counted cancellation terms.",
+      "receipt": "receipts/refund.json",
+      "bundleSha256": "sha256-bc41e5b42fb93982f3e959143290ef841cb3ba98d0d32b6da05f6c72db2d9803"
+    },
+    {
+      "case": "refund-exceeds-paid",
+      "status": "HOLD",
+      "ruleId": "SLrefund",
+      "reason": "Missing, invalid or potentially double-counted cancellation terms.",
+      "receipt": "receipts/refund.json",
+      "bundleSha256": "sha256-bc41e5b42fb93982f3e959143290ef841cb3ba98d0d32b6da05f6c72db2d9803"
+    },
+    {
+      "case": "ambiguous-fee",
+      "status": "HOLD",
+      "ruleId": "SLrefund",
+      "reason": "Missing, invalid or potentially double-counted cancellation terms.",
+      "receipt": "receipts/refund.json",
+      "bundleSha256": "sha256-bc41e5b42fb93982f3e959143290ef841cb3ba98d0d32b6da05f6c72db2d9803"
+    },
+    {
+      "case": "unknown-threshold",
+      "status": "HOLD",
+      "ruleId": "SLdecision",
+      "reason": "No explicit savings threshold.",
+      "receipt": "receipts/decision.json",
+      "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc"
+    },
+    {
+      "case": "safe-integer-overflow-avoided",
+      "status": "KEEP",
+      "ruleId": "SLdecision",
+      "reason": "Switching does not meet the explicit positive savings threshold.",
+      "currency": "USD",
+      "minorDigits": 2,
+      "alternativeAllIn": "18014398509491482",
+      "keepFutureCash": "0",
+      "switchFutureCash": "18014398509396482",
+      "netSaving": "-18014398509396482",
+      "supportingRuleIds": [
+        "SLscope",
+        "SLcurrency",
+        "SLavailable",
+        "SLallin",
+        "SLrefund",
+        "SLdecision"
+      ],
+      "receipt": "receipts/decision.json",
+      "bundleSha256": "sha256-40e9fd801c302a492cb239cf03091ed2c7f03b4500a038931bf5d13f8700c5bc"
+    }
+  ]
+}

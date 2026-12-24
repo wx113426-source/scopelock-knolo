@@ -34,7 +34,7 @@ Open [demo.html](demo.html) directly in a browser to explore all 27 cases and th
 
 For the full replay, the builder reads **only** the six cards. Files, memory and transcript scopes are explicitly empty. It creates a V5 image using the challenge's pinned versions (`@knolo/box@0.1.2`, `@knolo/mcp@0.2.4`, `@knolo/cli@6.2.11`), exports the skills image without a private or findings override, copies the exported image and policy to an isolated receiver, mounts with both pins and uses the actual local stdio MCP tools `knolo_verify`, `knolo_status`, `knolo_search` and `knolo_get`. The receiver executes the official CLI `receipt export --redact`, `receipt verify` and `receipt cite` for each of the six cards.
 
-See [the pin](evidence/pins.json), [the redacted export report](evidence/export-report.json), [the original verified receipts](evidence/receipts/) and [verification and decision cases](evidence/verification.json). The archived receipts are tied to the shipped image. Fresh receipts have fresh timestamps, IDs and bundle hashes.
+See [the pin](pins.json), [the redacted export report](export-report.json), the original verified receipts in the source archive’s evidence/receipts directory and [verification and decision cases](verification.json). The archived receipts are tied to the shipped image. Fresh receipts have fresh timestamps, IDs and bundle hashes.
 
 ### Decision formula
 
@@ -57,7 +57,7 @@ For the clear-saving fixture, the alternative is $900 and confirmed net refund $
 - Six authorized rule reads from the genuine pinned image, verified with real CLI replay/citation. The smoke test rejects a genuine but unrelated receipt (the search matched a different rule), and both verification and citation reject a one-byte modified image.
 - No personal data, vendor records, contact information, private transcripts, home paths or secrets are included. The synthetic dates, scope descriptions and amounts are fixtures, not live quotes.
 
-`scripts/review.mjs` accepts a fixture ID or input JSON matching the example in `tests/fixtures.mjs`. It is a deterministic example engine, not a substitute for verified inventory, contracts, exchange rates or authorization. See [decision cards](cards/) for the separate policy reasoning. A valid Knolo receipt is a retrieval-integrity record, not proof of the monetary inputs or the correctness of a claim. The evidence binding in `scripts/receipts.mjs` ensures that the retrieved rule matches the evaluation's rule; it does not authenticate external offers.
+`scripts/review.mjs` accepts a fixture ID or input JSON matching the example in `tests/fixtures.mjs`. It is a deterministic example engine, not a substitute for verified inventory, contracts, exchange rates or authorization. See the decision cards in the archive’s cards directory for the separate policy reasoning. A valid Knolo receipt is a retrieval-integrity record, not proof of the monetary inputs or the correctness of a claim. The evidence binding in `scripts/receipts.mjs` ensures that the retrieved rule matches the evaluation's rule; it does not authenticate external offers.
 
 ### Provenance
 
